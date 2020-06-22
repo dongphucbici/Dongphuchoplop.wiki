@@ -1,4 +1,4 @@
-Đồng phục họp lớp hay còn được gọi là đồng phục hội khóa (hoặc áo họp lớp) là một trong những dòng áo thun đồng phục phổ biến, mang nhiều ý nghĩa nhất.
+[Đồng phục họp lớp](https://github.com/dongphucbici/Dongphuchoplop/wiki/%C4%90%E1%BB%93ng-Ph%E1%BB%A5c-H%E1%BB%8Dp-L%E1%BB%9Bp-Cho-Ng%C3%A0y-G%E1%BA%B7p-M%E1%BA%B7t) hay còn được gọi là đồng phục hội khóa (hoặc áo họp lớp) là một trong những dòng áo thun đồng phục phổ biến, mang nhiều ý nghĩa nhất.
 
 Áo họp lớp dành cho nhiều lứa tuổi khác nhau; sử dụng trong các sự kiện gặp mặt của một tập thể đã từng một thời gắn bó trong cùng một mái trường. Đó có thể là cấp một, cấp hai, cấp ba, cao đẳng, đại học hay một khóa nghiệp vụ nào đó...
 
